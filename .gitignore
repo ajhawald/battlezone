@@ -1,0 +1,19 @@
+# .NET
+**/bin/
+**/obj/
+**/.vs/
+
+# Node/React
+**/node_modules/
+**/dist/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Local databases
+*.db
+
+# VS Code (optional)
+.vscode/
